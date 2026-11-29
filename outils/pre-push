@@ -1,0 +1,17 @@
+#!/bin/sh
+# Garde-fou : tant que le dépôt GitHub est PUBLIC, on refuse d'y envoyer
+# un projet qui contient des documents masqués (corrections pas encore activées…).
+# Quand le dépôt GitHub deviendra privé :  git config atomik.github-public false
+# Installation :  copier ce fichier dans .git/hooks/pre-push
+
+remote_name="$1"
+remote_url="$2"
+case "$remote_url" in
+  *github.com*)
+    if [ "$(git config --get atomik.github-public)" != "false" ]; then
+      py=".venv/Scripts/python.exe"; [ -x "$py" ] || py="python"
+      "$py" construire.py --controle-depot-public || exit 1
+    fi
+    ;;
+esac
+exit 0

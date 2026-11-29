@@ -129,9 +129,9 @@ class Construction:
                     listes.add(doc['fichier'])
                 visible = est_visible(doc, cle, self.aujourdhui, ou)
                 if not visible:
-                    if cle == 'corrections':
+                    if 'fichier' in doc:
                         d = doc.get('visible_a_partir_de')
-                        self.masques.append(f"{url}{doc.get('fichier', '')}" + (f" (publiée le {d})" if d else ''))
+                        self.masques.append(f"{url}{doc['fichier']}" + (f" (publiée le {d})" if d else ''))
                     continue
                 item = {'titre': doc['titre'], 'description': doc.get('description')}
                 if 'lien' in doc:
@@ -355,8 +355,22 @@ def main():
     ap = argparse.ArgumentParser(description='Construit le site dans public/')
     ap.add_argument('--date', help='date à utiliser pour les corrections programmées (AAAA-MM-JJ)')
     ap.add_argument('--brouillons', action='store_true', help='affiche les expériences non validées (aperçu local)')
+    ap.add_argument('--controle-depot-public', action='store_true',
+                    help="échoue si un document masqué existe (à lancer avant d'envoyer vers un dépôt PUBLIC)")
     a = ap.parse_args()
     aujourdhui = dt.date.fromisoformat(a.date) if a.date else dt.date.today()
+
+    if a.controle_depot_public:
+        c = Construction(aujourdhui, False)
+        c.site = {}
+        c.charger()
+        if c.masques:
+            print("✗ ENVOI BLOQUÉ : ce dépôt est public, et ces documents masqués y seraient téléchargeables :")
+            for m in c.masques:
+                print(f"     • {m}")
+            sys.exit(1)
+        print("✓ Aucun document masqué : envoi possible vers un dépôt public.")
+        return
 
     c = Construction(aujourdhui, a.brouillons)
     ok = c.lancer()
@@ -374,7 +388,7 @@ def main():
         for m in c.programmes:
             print(f"     • {m}")
     if c.masques:
-        print(f"  {len(c.masques)} correction(s) masquée(s), NON copiée(s) :")
+        print(f"  {len(c.masques)} document(s) masqué(s), NON copié(s) :")
         for m in c.masques:
             print(f"     • {m}")
     if a.brouillons:
