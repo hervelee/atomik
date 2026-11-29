@@ -1,0 +1,17 @@
+# Configuration du section. Voir GUIDE.md pour le mode d'emploi.
+
+titre: "Méthodes"
+sous_titre: "Pour bien travailler en physique-chimie (6e et 4e)"
+
+# --- À retenir (traces écrites) ---
+a_retenir:
+  - titre: "Mon cahier : ce que je fais à chaque cours"
+    fichier: organisation-du-cours.pdf
+  - titre: "Volet 1 – Les règles en classe et la tenue du cahier"
+    fichier: volet-1-regles-et-cahier.pdf
+  - titre: "Volet 2 – Bien apprendre en classe et à la maison"
+    fichier: volet-2-apprendre.pdf
+  - titre: "Volet 3 – Réussir en physique-chimie"
+    fichier: volet-3-reussir.pdf
+  - titre: "Kit méthodologique du collégien"
+    fichier: kit-methodes.pdf

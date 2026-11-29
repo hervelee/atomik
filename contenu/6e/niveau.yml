@@ -1,0 +1,11 @@
+# Configuration du niveau. Voir GUIDE.md pour le mode d'emploi.
+
+titre: "6e"
+sous_titre: "Cycle 3 · Sciences et technologie"
+couleur: "n6"
+ordre: 1
+
+# --- À retenir (traces écrites) ---
+a_retenir:
+  - titre: "Mon programme de l'année"
+    fichier: programme-de-l-annee.pdf

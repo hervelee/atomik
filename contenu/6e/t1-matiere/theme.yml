@@ -1,0 +1,23 @@
+# Configuration du thème. Voir GUIDE.md pour le mode d'emploi.
+
+titre: "La matière"
+numero: 1
+ordre: 1
+
+# --- À retenir (traces écrites) ---
+a_retenir:
+  - titre: "Fiche de révision du thème"
+    fichier: fiche-revision-matiere.pdf
+
+# --- Évaluations (pour s'entraîner) ---
+evaluations:
+  - titre: "Évaluation du thème – sujet A"
+    fichier: evaluation-theme-sujet-a.pdf
+  - titre: "Évaluation du thème – sujet B"
+    fichier: evaluation-theme-sujet-b.pdf
+
+# --- Corrections ---
+corrections:
+  - titre: "Corrigé – évaluation du thème (A et B)"
+    fichier: correction-evaluation-theme.pdf
+    visible: true

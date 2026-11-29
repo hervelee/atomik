@@ -1,0 +1,11 @@
+# Configuration du niveau. Voir GUIDE.md pour le mode d'emploi.
+
+titre: "4e"
+sous_titre: "Cycle 4 · Physique-chimie"
+couleur: "n4"
+ordre: 2
+
+# --- À retenir (traces écrites) ---
+a_retenir:
+  - titre: "Mon programme de l'année"
+    fichier: programme-de-l-annee.pdf

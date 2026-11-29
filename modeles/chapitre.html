@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% import "_docs.html" as docs %}
+{% block titre %}{{ chapitre.titre }} ({{ niveau.titre }}){% endblock %}
+{% block classe_corps %}theme-{{ niveau.couleur }}{% endblock %}
+{% block contenu %}
+<header class="bandeau bandeau--chap">
+  <span class="bandeau__badge">{{ niveau.titre }}</span>
+  <div>
+    <p class="bandeau__sur">{% if theme.numero %}Thème {{ theme.numero }} · {% endif %}{{ theme.titre }}</p>
+    <h1 class="bandeau__titre">{% if chapitre.numero %}<span class="bandeau__num">Chapitre {{ chapitre.numero }}</span> {% endif %}{{ chapitre.titre }}</h1>
+    {% if chapitre.problematique %}<p class="bandeau__pb">{{ chapitre.problematique }}</p>{% endif %}
+  </div>
+</header>
+{{ docs.rubriques(chapitre.rubriques) }}
+{% endblock %}

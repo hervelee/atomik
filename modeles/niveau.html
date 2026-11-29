@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% import "icones.html" as ic %}
+{% import "_docs.html" as docs %}
+{% block titre %}Classe de {{ niveau.titre }}{% endblock %}
+{% block classe_corps %}theme-{{ niveau.couleur }}{% endblock %}
+{% block contenu %}
+<header class="bandeau">
+  <span class="bandeau__badge">{{ niveau.titre }}</span>
+  <div>
+    <h1 class="bandeau__titre">Classe de {{ niveau.titre }}</h1>
+    <p class="bandeau__sous">{{ niveau.sous_titre }}</p>
+  </div>
+</header>
+
+{% for r in niveau.rubriques %}{% for d in r.docs %}
+<div class="doc-seul">{{ docs.document(d) }}</div>
+{% endfor %}{% endfor %}
+
+{% for t in niveau.themes %}
+<section class="theme{% if not t.chapitres and not t.rubriques %} theme--bientot{% endif %}" aria-labelledby="theme-{{ t.slug }}">
+  <h2 class="theme__titre" id="theme-{{ t.slug }}">
+    {% if t.numero %}<span class="theme__num">Thème {{ t.numero }}</span>{% endif %}
+    {{ t.titre }}
+  </h2>
+  {% if t.chapitres %}
+  <ol class="chapitres">
+    {% for c in t.chapitres %}
+    <li>
+      <a class="carte-chap" href="{{ t.slug }}/{{ c.slug }}/">
+        <span class="carte-chap__num" aria-hidden="true">{{ c.numero if c.numero is not none else loop.index }}</span>
+        <span class="carte-chap__texte">
+          <span class="carte-chap__titre"><span class="sr">Chapitre {{ c.numero }} : </span>{{ c.titre }}</span>
+          {% if c.problematique %}<span class="carte-chap__pb">{{ c.problematique }}</span>{% endif %}
+          <span class="carte-chap__rubs">
+            {% for r in c.rubriques %}<span class="mini mini--{{ r.cle }}" title="{{ r.nom }}">{{ ic.icone(r.icone) }}<span class="sr">{{ r.nom }}, </span></span>{% endfor %}
+          </span>
+        </span>
+        <span class="carte-chap__fleche">{{ ic.icone('fleche') }}</span>
+      </a>
+    </li>
+    {% endfor %}
+  </ol>
+  {% endif %}
+  {% if t.rubriques %}
+  <div class="theme__ressources">
+    <h3 class="theme__soustitre">Pour tout le thème</h3>
+    <ul class="docs docs--compact">
+      {% for r in t.rubriques %}{% for d in r.docs %}<li>{{ docs.document(d, t.slug ~ '/') }}</li>{% endfor %}{% endfor %}
+    </ul>
+  </div>
+  {% endif %}
+  {% if not t.chapitres and not t.rubriques %}
+  <p class="theme__bientot">{{ ic.icone('bientot') }} Bientôt en ligne</p>
+  {% endif %}
+</section>
+{% endfor %}
+{% endblock %}

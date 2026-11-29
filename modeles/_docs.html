@@ -1,0 +1,31 @@
+{% import "icones.html" as ic %}
+{# Liste des rubriques d'un chapitre ou d'une section. prefixe = chemin ajouté devant les fichiers. #}
+{% macro rubriques(liste, prefixe='') %}
+{% if liste|length > 1 %}
+<nav class="puces" aria-label="Rubriques de la page">
+  {% for r in liste %}<a class="puce puce--{{ r.cle }}" href="#{{ r.cle }}">{{ ic.icone(r.icone) }}{{ r.nom }}<span class="puce__nb">{{ r.docs|length }}</span></a>{% endfor %}
+</nav>
+{% endif %}
+{% for r in liste %}
+<section class="rubrique rubrique--{{ r.cle }}" id="{{ r.cle }}" aria-labelledby="titre-{{ r.cle }}">
+  <h2 class="rubrique__titre" id="titre-{{ r.cle }}"><span class="rubrique__pastille">{{ ic.icone(r.icone) }}</span>{{ r.nom }}</h2>
+  <ul class="docs">
+    {% for d in r.docs %}
+    <li>{{ document(d, prefixe) }}</li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}
+{% endmacro %}
+
+{% macro document(d, prefixe='') %}
+<a class="doc" href="{% if d.externe %}{{ d.url }}{% else %}{{ prefixe }}{{ d.url }}{% endif %}"{% if d.externe %} rel="noopener noreferrer" target="_blank"{% endif %}>
+  <span class="doc__ico">{{ ic.icone('externe' if d.externe else 'doc') }}</span>
+  <span class="doc__texte">
+    <span class="doc__titre">{{ d.titre }}</span>
+    {% if d.description %}<span class="doc__desc">{{ d.description }}</span>{% endif %}
+    <span class="doc__meta">{% if d.externe %}Lien vers un autre site{% else %}{{ d.format }} · {{ d.taille }}{% endif %}</span>
+  </span>
+  <span class="doc__fleche">{{ ic.icone('fleche') }}</span>
+</a>
+{% endmacro %}

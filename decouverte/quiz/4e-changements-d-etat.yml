@@ -1,0 +1,47 @@
+# Quiz : voir le mode d'emploi en haut de 6e-etats-de-la-matiere.yml
+
+titre: "Les changements d'état"
+niveau: 4e
+theme: "La matière"
+description: "Fusion, vaporisation, solidification… 8 questions pour réviser le chapitre 2."
+
+questions:
+  - question: "Comment s'appelle le passage de l'état solide à l'état liquide ?"
+    choix: ["La solidification", "La fusion", "La vaporisation", "La liquéfaction"]
+    reponse: "La fusion"
+    explication: "Fusion : solide → liquide. Exemple : un glaçon qui fond."
+
+  - question: "La buée qui se forme sur un miroir froid est…"
+    choix: ["une fusion", "une solidification", "une liquéfaction", "une vaporisation"]
+    reponse: "une liquéfaction"
+    explication: "La vapeur d'eau (gaz) de l'air devient liquide au contact du miroir froid : c'est une liquéfaction."
+
+  - question: "Pendant la fusion de la glace pure, la température…"
+    choix: ["augmente", "diminue", "reste constante (0 °C)", "monte puis descend"]
+    reponse: "reste constante (0 °C)"
+    explication: "Pendant le changement d'état d'un corps pur, la température reste constante : c'est un palier."
+
+  - question: "Dans un système fermé, la masse se conserve lors d'un changement d'état."
+    choix: ["Vrai", "Faux"]
+    reponse: "Vrai"
+    explication: "Les particules ne disparaissent pas : elles s'organisent et bougent différemment. La masse ne change pas."
+
+  - question: "Lors d'un changement d'état, le volume se conserve toujours."
+    choix: ["Vrai", "Faux"]
+    reponse: "Faux"
+    explication: "Le volume peut changer : par exemple, l'eau augmente de volume en devenant glace."
+
+  - question: "Dans un gaz, les particules sont…"
+    choix: ["serrées et ordonnées", "serrées et désordonnées", "éloignées et désordonnées", "éloignées et immobiles"]
+    reponse: "éloignées et désordonnées"
+    explication: "Dans un gaz, les particules sont très éloignées les unes des autres et se déplacent dans tous les sens."
+
+  - question: "Comment s'appelle le passage de l'état liquide à l'état gazeux ?"
+    choix: ["La vaporisation", "La liquéfaction", "La fusion", "La solidification"]
+    reponse: "La vaporisation"
+    explication: "Vaporisation : liquide → gaz. Elle peut se faire par ébullition ou par évaporation."
+
+  - question: "Un changement d'état est une transformation…"
+    choix: ["physique", "chimique"]
+    reponse: "physique"
+    explication: "Pendant un changement d'état, l'espèce chimique reste la même (l'eau reste de l'eau) : c'est une transformation physique."

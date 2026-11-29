@@ -1,0 +1,69 @@
+# Configuration du chapitre. Voir GUIDE.md pour le mode d'emploi.
+
+titre: "États et transformations physiques de la matière"
+numero: 2
+ordre: 2
+problematique: "Comment la matière change-t-elle d'état ?"
+
+# --- Activités ---
+activites:
+  - titre: "Activité 1 – Les états de la matière"
+    fichier: activite-1-etats-matiere.pdf
+  - titre: "Activité 2 – Les changements d'état"
+    fichier: activite-2-changements-etat.pdf
+
+# --- À retenir (traces écrites) ---
+a_retenir:
+  - titre: "États et transformations physiques"
+    fichier: a-retenir-etats.pdf
+  - titre: "Fiche de révision"
+    fichier: fiche-revision.pdf
+
+# --- Exercices ---
+exercices:
+  - titre: "Exercices"
+    fichier: exercices.pdf
+  - titre: "Exercices – version adaptée"
+    fichier: exercices-adaptes.pdf
+  - titre: "Coups de pouce pour les exercices"
+    fichier: coups-de-pouce.pdf
+  - titre: "Exercices d'application"
+    fichier: exercices-application.pdf
+
+# --- Évaluations (pour s'entraîner) ---
+evaluations:
+  - titre: "Évaluation bilan – sujet A"
+    fichier: evaluation-bilan-a.pdf
+  - titre: "Évaluation bilan – sujet B"
+    fichier: evaluation-bilan-b.pdf
+  - titre: "Évaluation bilan – version aménagée"
+    fichier: evaluation-bilan-amenagee.pdf
+  - titre: "Évaluation de rattrapage"
+    fichier: evaluation-rattrapage.pdf
+
+# --- Corrections ---
+corrections:
+  - titre: "Correction – activité 1"
+    fichier: correction-activite-1.pdf
+    visible: true
+  - titre: "Correction – activité 2"
+    fichier: correction-activite-2.pdf
+    visible: true
+  - titre: "Correction – exercices"
+    fichier: correction-exercices.pdf
+    visible: true
+  - titre: "Correction – exercices d'application"
+    fichier: correction-exercices-application.pdf
+    visible: true
+  - titre: "Corrigé – évaluation bilan A"
+    fichier: correction-evaluation-bilan-a.pdf
+    visible: true
+  - titre: "Corrigé – évaluation bilan B"
+    fichier: correction-evaluation-bilan-b.pdf
+    visible: true
+  - titre: "Corrigé – évaluation aménagée"
+    fichier: correction-evaluation-bilan-amenagee.pdf
+    visible: true
+  - titre: "Corrigé – évaluation de rattrapage"
+    fichier: correction-evaluation-rattrapage.pdf
+    visible: true

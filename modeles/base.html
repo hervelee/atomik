@@ -1,0 +1,57 @@
+{% import "icones.html" as ic %}
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block titre %}{{ site.nom }}{% endblock %} · {{ site.nom }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#1b2033">
+  <link rel="icon" href="{{ racine }}assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ racine }}assets/css/style.css">
+</head>
+<body class="{% block classe_corps %}{% endblock %}">
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+  <header class="entete">
+    <div class="entete__barre">
+      <a class="logo" href="{{ racine }}" aria-label="{{ site.nom }}, retour à l'accueil">
+        {{ ic.logo() }}
+        <span class="logo__texte">{{ site.nom }}</span>
+      </a>
+      <nav class="nav" aria-label="Navigation principale">
+        <ul>
+          {% for n in niveaux_nav %}
+          <li><a class="nav__lien nav__lien--{{ n.couleur }}{% if page_url.startswith(n.url) %} actif{% endif %}" href="{{ racine }}{{ n.url }}"{% if page_url.startswith(n.url) %} aria-current="true"{% endif %}>{{ n.titre }}</a></li>
+          {% endfor %}
+          <li><a class="nav__lien nav__lien--meth{% if page_url.startswith('methodes/') %} actif{% endif %}" href="{{ racine }}methodes/">Méthodes</a></li>
+          <li><a class="nav__lien nav__lien--dec{% if page_url.startswith('decouverte/') %} actif{% endif %}" href="{{ racine }}decouverte/">Découverte</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  {% if fil %}
+  <nav class="fil" aria-label="Fil d'Ariane">
+    <ol>
+      <li><a href="{{ racine }}">Accueil</a></li>
+      {% for nom, url in fil %}
+      {% if url %}<li><a href="{{ racine }}{{ url }}">{{ nom }}</a></li>
+      {% else %}<li aria-current="page">{{ nom }}</li>{% endif %}
+      {% endfor %}
+    </ol>
+  </nav>
+  {% endif %}
+
+  <main id="contenu" tabindex="-1">
+    {% block contenu %}{% endblock %}
+  </main>
+
+  <footer class="pied">
+    <p><strong>{{ site.nom }}</strong>, {{ site.slogan }} Physique-chimie au collège · {{ site.annee }}</p>
+    <p class="pied__rgpd">{{ ic.icone('bouclier') }} Ce site n'utilise aucun cookie, aucun traceur et aucune statistique. Il ne charge rien depuis un autre site.</p>
+    <p class="pied__credits">Polices : Luciole © Laurent Bourcellier &amp; Jonathan Perez (CC BY 4.0) · Fredoka (SIL OFL). Mis à jour le {{ date_construction.strftime('%d/%m/%Y') }}.</p>
+  </footer>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

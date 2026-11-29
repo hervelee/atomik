@@ -1,0 +1,51 @@
+# Quiz. Pour chaque question :
+#   question:    l'énoncé
+#   choix:       la liste des propositions (2 ou plus ; pour un vrai/faux : ["Vrai", "Faux"])
+#   reponse:     la bonne proposition, recopiée EXACTEMENT comme dans « choix »
+#   explication: ce qui s'affiche après la réponse (facultatif mais conseillé)
+
+titre: "Les états de la matière"
+niveau: 6e
+theme: "La matière"
+description: "Solide, liquide ou gaz ? 8 questions pour vérifier que tu as compris le chapitre 1."
+
+questions:
+  - question: "Lequel de ces matériaux est un solide ?"
+    choix: ["L'huile", "Le bois", "L'air", "Le lait"]
+    reponse: "Le bois"
+    explication: "Le bois a une forme propre : il garde sa forme même si on le change de récipient."
+
+  - question: "Un liquide a…"
+    choix: ["une forme propre et un volume propre", "une forme propre mais pas de volume propre", "un volume propre mais pas de forme propre", "ni forme propre ni volume propre"]
+    reponse: "un volume propre mais pas de forme propre"
+    explication: "Un liquide prend la forme du récipient, mais son volume ne change pas."
+
+  - question: "Au repos, la surface libre d'un liquide est…"
+    choix: ["plane et horizontale", "toujours penchée", "arrondie vers le haut", "verticale"]
+    reponse: "plane et horizontale"
+    explication: "Même si on incline le verre, la surface de l'eau reste plane et horizontale."
+
+  - question: "Le sucre en poudre peut s'écouler. C'est donc un liquide."
+    choix: ["Vrai", "Faux"]
+    reponse: "Faux"
+    explication: "C'est un solide divisé : chaque grain de sucre, pris seul, a une forme propre."
+
+  - question: "On bouche une seringue pleine d'air et on appuie sur le piston. Que se passe-t-il ?"
+    choix: ["Rien, le piston ne bouge pas", "Le piston s'enfonce : l'air est compressible", "La seringue se vide", "L'air devient liquide"]
+    reponse: "Le piston s'enfonce : l'air est compressible"
+    explication: "Un gaz est compressible : on peut diminuer son volume en appuyant dessus."
+
+  - question: "Quand on relâche le piston de la seringue bouchée, il revient en arrière. On dit que le gaz est…"
+    choix: ["expansible", "solide", "dissous", "homogène"]
+    reponse: "expansible"
+    explication: "Un gaz est expansible : il occupe tout l'espace qui lui est offert."
+
+  - question: "Un gaz a-t-il un volume propre ?"
+    choix: ["Oui", "Non"]
+    reponse: "Non"
+    explication: "Un gaz n'a ni forme propre ni volume propre : il occupe tout le volume du récipient."
+
+  - question: "Dans une démarche scientifique, que fait-on juste après avoir formulé une hypothèse ?"
+    choix: ["On conclut", "On la teste par une expérience", "On l'apprend par cœur", "On change de question"]
+    reponse: "On la teste par une expérience"
+    explication: "Problème → hypothèse → expérience pour la tester → observation → conclusion."

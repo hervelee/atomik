@@ -1,0 +1,48 @@
+# Configuration du chapitre. Voir GUIDE.md pour le mode d'emploi.
+
+titre: "Les mélanges"
+numero: 2
+ordre: 2
+problematique: "Comment reconnaître les différents types de mélanges ?"
+
+# --- Activités ---
+activites:
+  - titre: "Activité 1 – Les mélanges du quotidien"
+    fichier: activite-1-melanges-quotidien.pdf
+
+# --- À retenir (traces écrites) ---
+a_retenir:
+  - titre: "Les mélanges"
+    fichier: a-retenir-melanges.pdf
+
+# --- Cartes mentales ---
+cartes_mentales:
+  - titre: "Carte mentale – les mélanges"
+    fichier: carte-mentale-melanges.pdf
+
+# --- Exercices ---
+exercices:
+  - titre: "QCM – Ai-je compris ? (A et B)"
+    fichier: qcm-melanges.pdf
+
+# --- Évaluations (pour s'entraîner) ---
+evaluations:
+  - titre: "Évaluation – les mélanges (sujet A)"
+    fichier: evaluation-melanges-a.pdf
+  - titre: "Évaluation – les mélanges (sujet B)"
+    fichier: evaluation-melanges-b.pdf
+
+# --- Corrections ---
+corrections:
+  - titre: "Correction – activité 1"
+    fichier: correction-activite-1.pdf
+    visible: true
+  - titre: "Corrigé – QCM (A et B)"
+    fichier: correction-qcm-melanges.pdf
+    visible: true
+  - titre: "Corrigé – évaluation sujet A"
+    fichier: correction-evaluation-melanges-a.pdf
+    visible: true
+  - titre: "Corrigé – évaluation sujet B"
+    fichier: correction-evaluation-melanges-b.pdf
+    visible: true

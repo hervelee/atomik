@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% import "icones.html" as ic %}
+{% import "_onglets.html" as og %}
+{% block titre %}Expériences maison{% endblock %}
+{% block classe_corps %}theme-dec{% endblock %}
+{% block contenu %}
+{{ og.barre(onglets, onglet, racine) }}
+<h1 class="titre-page">Expériences maison</h1>
+<p class="chapeau">Des manipulations sans danger, avec du matériel qu'on trouve à la maison. <strong>Demande toujours l'accord d'un adulte avant de commencer.</strong></p>
+{% for e in experiences %}
+<details class="exp" id="{{ e.slug }}"{% if loop.first %} open{% endif %}>
+  <summary class="exp__resume">
+    <span class="exp__titre">{{ e.titre }}</span>
+    <span class="exp__meta">
+      {% for n in e.niveaux or [] %}<span class="etiquette etiquette--{{ 'n6' if n == '6e' else 'n4' }}">{{ n }}</span>{% endfor %}
+      {% if e.duree %}<span class="etiquette">{{ e.duree }}</span>{% endif %}
+      {% if e.brouillon %}<span class="etiquette etiquette--brouillon">À valider (non publiée)</span>{% endif %}
+    </span>
+  </summary>
+  <div class="exp__corps">
+    {% if e.question %}<p class="exp__question">{{ e.question }}</p>{% endif %}
+    <div class="exp__securite" role="note">{{ ic.icone('securite') }}<div><strong>Sécurité</strong><p>{{ e.securite }}</p></div></div>
+    <h2 class="exp__h">{{ ic.icone('liste') }}Matériel</h2>
+    <ul class="exp__liste">{% for m in e.materiel %}<li>{{ m }}</li>{% endfor %}</ul>
+    <h2 class="exp__h">{{ ic.icone('etapes') }}Étapes</h2>
+    <ol class="exp__etapes">{% for s in e.etapes %}<li>{{ s }}</li>{% endfor %}</ol>
+    <h2 class="exp__h">{{ ic.icone('oeil') }}Ce qu'on observe</h2>
+    <p>{{ e.observation }}</p>
+    <details class="exp__expl">
+      <summary>{{ ic.icone('lumiere') }}L'explication (réfléchis d'abord !)</summary>
+      <p>{{ e.explication }}</p>
+    </details>
+  </div>
+</details>
+{% else %}
+<p class="vide">Les premières expériences arrivent bientôt.</p>
+{% endfor %}
+{% endblock %}

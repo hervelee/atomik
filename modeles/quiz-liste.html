@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% import "icones.html" as ic %}
+{% import "_onglets.html" as og %}
+{% block titre %}Défis et quiz{% endblock %}
+{% block classe_corps %}theme-dec{% endblock %}
+{% block contenu %}
+{{ og.barre(onglets, onglet, racine) }}
+<h1 class="titre-page">Défis et quiz</h1>
+<p class="chapeau">Teste tes connaissances avec une correction immédiate. Pas besoin de compte, et rien n'est enregistré.</p>
+<ul class="quiz-liste">
+  {% for q in quiz %}
+  <li><a class="carte-quiz" href="{{ q.slug }}/">
+    <span class="carte-quiz__ico">{{ ic.icone('quiz') }}</span>
+    <span class="carte-quiz__texte">
+      <span class="carte-quiz__titre">{{ q.titre }}</span>
+      {% if q.description %}<span class="carte-quiz__desc">{{ q.description }}</span>{% endif %}
+      <span class="carte-quiz__meta">{% if q.niveau %}<span class="etiquette etiquette--{{ 'n6' if q.niveau == '6e' else 'n4' }}">{{ q.niveau }}</span>{% endif %}{% if q.theme %}<span class="etiquette">{{ q.theme }}</span>{% endif %}<span class="etiquette">{{ q.questions|length }} questions</span></span>
+    </span>
+    <span class="carte-chap__fleche">{{ ic.icone('fleche') }}</span>
+  </a></li>
+  {% else %}
+  <li class="vide">Les premiers quiz arrivent bientôt.</li>
+  {% endfor %}
+</ul>
+{% endblock %}

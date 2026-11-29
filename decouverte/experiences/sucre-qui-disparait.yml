@@ -1,0 +1,30 @@
+# Expérience maison : EXEMPLE à relire.
+# Elle n'est PAS publiée tant que la ligne « validee: true » n'est pas présente.
+
+titre: "Le sucre a-t-il disparu ?"
+niveaux: [6e]
+duree: "15 min"
+question: "Quand on met du sucre dans l'eau, où passe-t-il ?"
+
+materiel:
+  - "1 verre transparent"
+  - "de l'eau du robinet (froide)"
+  - "des morceaux de sucre"
+  - "1 petite cuillère"
+  - "1 balance de cuisine (si tu en as une)"
+
+etapes:
+  - "Remplis le verre à moitié avec de l'eau froide."
+  - "Si tu as une balance, pèse le verre d'eau et 3 morceaux de sucre, puis note les deux masses."
+  - "Mets 1 morceau de sucre dans l'eau et mélange pendant 1 minute."
+  - "Recommence avec un 2e, puis un 3e morceau."
+  - "Pèse de nouveau le verre (avec le sucre dedans)."
+  - "Goûte une gorgée de l'eau."
+
+observation: "Le sucre n'est plus visible et l'eau reste transparente. Pourtant, l'eau a un goût sucré, et la masse totale n'a pas changé."
+
+explication: "Le sucre ne disparaît pas : il se dissout. Il se disperse en particules trop petites pour être vues, mélangées à l'eau. On obtient un mélange homogène, appelé solution. La masse se conserve : la masse de l'eau sucrée est égale à la masse de l'eau plus celle du sucre."
+
+securite: "Utilise uniquement de l'eau froide ou tiède du robinet, jamais d'eau bouillante. Ne goûte que si tu as utilisé un verre et une cuillère propres de la cuisine. Range et nettoie après l'expérience."
+
+# validee: true

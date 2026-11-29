@@ -1,0 +1,62 @@
+# Configuration du chapitre. Voir GUIDE.md pour le mode d'emploi.
+
+titre: "Démarche scientifique et états de la matière"
+numero: 1
+ordre: 1
+problematique: "Comment reconnaître un solide, un liquide et un gaz ?"
+
+# --- Activités ---
+activites:
+  - titre: "Activité 0 et 1 – La démarche d'investigation : un petit Cluédo"
+    fichier: activite-0-1-demarche-scientifique.pdf
+  - titre: "Activité 2 – Le défi des trois états de la matière"
+    fichier: activite-2-trois-etats.pdf
+  - titre: "Activité 3 – Le défi du sucre et de l'eau"
+    fichier: activite-3-sucre-et-eau.pdf
+  - titre: "Activité 3 bis – Le tribunal des états de la matière"
+    fichier: activite-3bis-tribunal.pdf
+  - titre: "Activité 4 – Le mystère de la seringue fermée"
+    fichier: activite-4-seringue.pdf
+
+# --- À retenir (traces écrites) ---
+a_retenir:
+  - titre: "La démarche scientifique"
+    fichier: a-retenir-demarche-scientifique.pdf
+  - titre: "Les trois états de la matière"
+    fichier: a-retenir-trois-etats.pdf
+  - titre: "Fiche de synthèse – les états de la matière"
+    fichier: fiche-synthese-etats.pdf
+  - titre: "Solide compact, solide divisé, liquide"
+    fichier: a-retenir-solide-divise.pdf
+  - titre: "Bilan – le tribunal des états de la matière"
+    fichier: a-retenir-tribunal.pdf
+  - titre: "Un gaz est compressible et expansible"
+    fichier: a-retenir-gaz.pdf
+
+# --- Évaluations (pour s'entraîner) ---
+evaluations:
+  - titre: "Évaluation rapide – version A"
+    fichier: evaluation-rapide-a.pdf
+  - titre: "Évaluation rapide – version B"
+    fichier: evaluation-rapide-b.pdf
+
+# --- Corrections ---
+corrections:
+  - titre: "Correction – activités 0 et 1"
+    fichier: correction-activite-0-1.pdf
+    visible: true
+  - titre: "Correction – activité 2"
+    fichier: correction-activite-2.pdf
+    visible: true
+  - titre: "Correction – activité 3"
+    fichier: correction-activite-3.pdf
+    visible: true
+  - titre: "Correction – activité 3 bis"
+    fichier: correction-activite-3bis.pdf
+    visible: true
+  - titre: "Correction – activité 4"
+    fichier: correction-activite-4.pdf
+    visible: true
+  - titre: "Corrigé – évaluation rapide (A et B)"
+    fichier: correction-evaluation-rapide.pdf
+    visible: true

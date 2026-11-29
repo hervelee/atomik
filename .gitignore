@@ -1,0 +1,6 @@
+public/
+.venv/
+__pycache__/
+*.pyc
+INVENTAIRE.md
+.claude/

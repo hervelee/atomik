@@ -1,0 +1,16 @@
+# Publication sur la Forge des communs numériques éducatifs (GitLab Pages).
+# Le site est reconstruit :
+#   - à chaque envoi (push) sur la branche principale ;
+#   - chaque jour, grâce à une « planification de pipeline » (Build > Pipeline schedules),
+#     réglée à 04:00 UTC, pour publier les corrections dont la date est arrivée.
+
+pages:
+  image: python:3.12-slim
+  script:
+    - pip install --no-cache-dir -r requirements.txt
+    - python construire.py
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH

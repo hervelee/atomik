@@ -1,0 +1,32 @@
+# Configuration du chapitre. Voir GUIDE.md pour le mode d'emploi.
+
+titre: "Modéliser la matière"
+numero: 1
+ordre: 1
+problematique: "Comment se structure la matière ?"
+
+# --- Activités ---
+activites:
+  - titre: "Activité 1 – La structure de la matière"
+    fichier: activite-1-structure-matiere.pdf
+  - titre: "Activité 2 – Atomes et molécules"
+    fichier: activite-2-atomes-molecules.pdf
+
+# --- À retenir (traces écrites) ---
+a_retenir:
+  - titre: "Modéliser la matière"
+    fichier: a-retenir-modeliser.pdf
+
+# --- Exercices ---
+exercices:
+  - titre: "Exercices – formules chimiques"
+    fichier: exercices-formules.pdf
+
+# --- Corrections ---
+corrections:
+  - titre: "Correction – activité 2"
+    fichier: correction-activite-2.pdf
+    visible: true
+  - titre: "Correction – exercices formules"
+    fichier: correction-exercices-formules.pdf
+    visible: true

@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% import "_onglets.html" as og %}
+{% block titre %}Quiz : {{ quiz.titre }}{% endblock %}
+{% block classe_corps %}theme-dec{% endblock %}
+{% block contenu %}
+{{ og.barre(onglets, onglet, racine) }}
+<h1 class="titre-page">{{ quiz.titre }}</h1>
+{% if quiz.description %}<p class="chapeau">{{ quiz.description }}</p>{% endif %}
+<div class="quiz" id="quiz">
+  <noscript><p class="vide">Ce quiz a besoin de JavaScript pour fonctionner.</p></noscript>
+</div>
+<script type="application/json" id="quiz-donnees">{{ quiz_json|safe }}</script>
+{% endblock %}
+{% block scripts %}<script src="{{ racine }}assets/js/quiz.js"></script>{% endblock %}

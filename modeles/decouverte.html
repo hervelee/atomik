@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% import "icones.html" as ic %}
+{% block titre %}Découverte{% endblock %}
+{% block classe_corps %}theme-dec{% endblock %}
+{% block contenu %}
+<header class="bandeau">
+  <div>
+    <h1 class="bandeau__titre">Découverte</h1>
+    <p class="bandeau__sous">Pour aller plus loin, à ton rythme, quand tu veux.</p>
+  </div>
+</header>
+<ul class="tuiles tuiles--grandes">
+  <li><a class="tuile tuile--sim" href="simulations/"><span class="tuile__ico">{{ ic.icone('simulation') }}</span><span class="tuile__titre">Simulations et vidéos</span><span class="tuile__sous">{{ nb[0] }} liens choisis et commentés</span></a></li>
+  <li><a class="tuile tuile--exp" href="experiences/"><span class="tuile__ico">{{ ic.icone('experience') }}</span><span class="tuile__titre">Expériences maison</span><span class="tuile__sous">{{ nb[1] }} expérience{{ 's' if nb[1] > 1 }} sans danger</span></a></li>
+  <li><a class="tuile tuile--quiz" href="quiz/"><span class="tuile__ico">{{ ic.icone('quiz') }}</span><span class="tuile__titre">Défis et quiz</span><span class="tuile__sous">{{ nb[2] }} quiz, correction immédiate</span></a></li>
+</ul>
+{% endblock %}

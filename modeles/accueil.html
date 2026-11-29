@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% import "icones.html" as ic %}
+{% block titre %}Accueil{% endblock %}
+{% block classe_corps %}page-accueil{% endblock %}
+{% block contenu %}
+<section class="heros">
+  <div class="heros__bulles" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+  <h1 class="heros__titre">{{ site.nom }}</h1>
+  <p class="heros__slogan">{{ site.slogan }}</p>
+  <p class="heros__intro">Toutes tes activités, traces écrites, exercices et corrections de physique-chimie, au même endroit.</p>
+</section>
+
+<h2 class="titre-bloc">Choisis ta classe</h2>
+<ul class="niveaux">
+  {% for n in niveaux %}
+  <li>
+    <a class="carte-niveau carte-niveau--{{ n.couleur }}" href="{{ n.url }}">
+      <span class="carte-niveau__badge">{{ n.titre }}</span>
+      <span class="carte-niveau__texte">
+        <span class="carte-niveau__titre">Classe de {{ n.titre }}</span>
+        <span class="carte-niveau__sous">{{ n.sous_titre }}</span>
+        <span class="carte-niveau__nb">{{ n.themes|map(attribute='chapitres')|map('length')|sum }} chapitres en ligne</span>
+      </span>
+      <span class="carte-niveau__fleche">{{ ic.icone('fleche') }}</span>
+    </a>
+  </li>
+  {% endfor %}
+</ul>
+
+<h2 class="titre-bloc">Et aussi…</h2>
+<ul class="tuiles">
+  {% for s in sections %}
+  <li><a class="tuile tuile--meth" href="{{ s.url }}"><span class="tuile__ico">{{ ic.icone('livre') }}</span><span class="tuile__titre">{{ s.titre }}</span><span class="tuile__sous">{{ s.sous_titre }}</span></a></li>
+  {% endfor %}
+  <li><a class="tuile tuile--sim" href="decouverte/simulations/"><span class="tuile__ico">{{ ic.icone('simulation') }}</span><span class="tuile__titre">Simulations et vidéos</span><span class="tuile__sous">Pour voir les sciences autrement</span></a></li>
+  <li><a class="tuile tuile--exp" href="decouverte/experiences/"><span class="tuile__ico">{{ ic.icone('experience') }}</span><span class="tuile__titre">Expériences maison</span><span class="tuile__sous">Sans danger, avec ce qu'on a chez soi</span></a></li>
+  <li><a class="tuile tuile--quiz" href="decouverte/quiz/"><span class="tuile__ico">{{ ic.icone('quiz') }}</span><span class="tuile__titre">Défis et quiz</span><span class="tuile__sous">Teste-toi, la correction est immédiate</span></a></li>
+</ul>
+{% endblock %}

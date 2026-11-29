@@ -1,0 +1,45 @@
+# Simulations et vidéos, classées par thème.
+# Pour chaque lien :
+#   titre:       nom affiché
+#   url:         adresse complète (https://…)
+#   type:        simulation  ou  video
+#   niveaux:     [6e], [4e] ou [6e, 4e]
+#   commentaire: une ou deux phrases pour dire à l'élève quoi faire / regarder
+#
+# Pour les vidéos, privilégier Tube (https://tube-sciences-technologies.apps.education.fr/…)
+# ou https://www.youtube-nocookie.com/embed/… (YouTube sans cookie publicitaire).
+
+themes:
+  - titre: "La matière : états et changements d'état"
+    liens:
+      - titre: "États de la matière : les bases"
+        url: "https://phet.colorado.edu/fr/simulations/states-of-matter-basics"
+        type: simulation
+        niveaux: [6e, 4e]
+        commentaire: "Chauffe et refroidis de l'eau, de l'oxygène ou du néon : observe comment bougent les particules dans un solide, un liquide et un gaz."
+      - titre: "Masse volumique"
+        url: "https://phet.colorado.edu/fr/simulations/density"
+        type: simulation
+        niveaux: [4e]
+        commentaire: "Plonge des blocs dans l'eau : pourquoi certains flottent et d'autres coulent ? Compare leur masse et leur volume."
+
+  - titre: "Les mélanges et la dissolution"
+    liens:
+      - titre: "Concentration"
+        url: "https://phet.colorado.edu/fr/simulations/concentration"
+        type: simulation
+        niveaux: [6e]
+        commentaire: "Ajoute du soluté dans l'eau jusqu'à ce qu'il ne se dissolve plus : c'est la saturation, comme dans notre TP avec le sel."
+
+  - titre: "Atomes, molécules et transformations chimiques"
+    liens:
+      - titre: "Construire une molécule"
+        url: "https://phet.colorado.edu/fr/simulations/build-a-molecule"
+        type: simulation
+        niveaux: [4e]
+        commentaire: "Assemble des atomes pour fabriquer l'eau (H₂O), le dioxyde de carbone (CO₂)… et vérifie leur formule."
+      - titre: "Réactifs, produits et restes"
+        url: "https://phet.colorado.edu/fr/simulations/reactants-products-and-leftovers"
+        type: simulation
+        niveaux: [4e]
+        commentaire: "Comme une recette de sandwich : quand une transformation chimique a lieu, que deviennent les réactifs ?"

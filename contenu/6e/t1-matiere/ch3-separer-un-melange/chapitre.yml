@@ -1,0 +1,51 @@
+# Configuration du chapitre. Voir GUIDE.md pour le mode d'emploi.
+
+titre: "Séparer les constituants d'un mélange"
+numero: 3
+ordre: 3
+problematique: "Comment séparer les constituants d'un mélange ?"
+
+# --- Activités ---
+activites:
+  - titre: "Activité 1 – Décantation et filtration"
+    fichier: activite-1-decantation-filtration.pdf
+  - titre: "Activité 1 bis – Rendre l'eau potable"
+    fichier: activite-1bis-eau-potable.pdf
+  - titre: "Activité 2 – Séparer deux liquides non miscibles"
+    fichier: activite-2-liquides-non-miscibles.pdf
+  - titre: "Activité 2 ter – Marée noire"
+    fichier: activite-2ter-maree-noire.pdf
+  - titre: "Activité 2 ter – Dossier photos"
+    fichier: activite-2ter-dossier-photos.pdf
+  - titre: "Activité 3 – L'air, un mélange de gaz"
+    fichier: activite-3-air.pdf
+  - titre: "Activité 4 – Récupérer un solide dissous"
+    fichier: activite-4-solide-dissous.pdf
+
+# --- TP ---
+tp:
+  - titre: "TP – Jusqu'où peut-on dissoudre ?"
+    fichier: tp-saturation.pdf
+  - titre: "TP – Schéma du protocole"
+    fichier: tp-saturation-schemas.pdf
+
+# --- À retenir (traces écrites) ---
+a_retenir:
+  - titre: "Décantation et filtration"
+    fichier: a-retenir-decantation-filtration.pdf
+  - titre: "De quoi l'air est-il composé ?"
+    fichier: a-retenir-air.pdf
+  - titre: "Peut-on dissoudre autant de solide que l'on veut ?"
+    fichier: a-retenir-saturation.pdf
+
+# --- Corrections ---
+corrections:
+  - titre: "Correction – activité 2 ter"
+    fichier: correction-activite-2ter.pdf
+    visible: true
+  - titre: "Correction – activité 3 (l'air)"
+    fichier: correction-activite-3-air.pdf
+    visible: true
+  - titre: "Correction – TP saturation"
+    fichier: correction-tp-saturation.pdf
+    visible: true

@@ -1,0 +1,8 @@
+{% import "icones.html" as ic %}
+{% macro barre(onglets, actif, racine) %}
+<nav class="onglets" aria-label="Rubriques Découverte">
+  {% for cle, nom, icone in onglets %}
+  <a class="onglet onglet--{{ cle }}{% if cle == actif %} actif{% endif %}" href="{{ racine }}decouverte/{{ cle }}/"{% if cle == actif %} aria-current="page"{% endif %}>{{ ic.icone(icone) }}<span>{{ nom }}</span></a>
+  {% endfor %}
+</nav>
+{% endmacro %}

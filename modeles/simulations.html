@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% import "icones.html" as ic %}
+{% import "_onglets.html" as og %}
+{% block titre %}Simulations et vidéos{% endblock %}
+{% block classe_corps %}theme-dec{% endblock %}
+{% block contenu %}
+{{ og.barre(onglets, onglet, racine) }}
+<h1 class="titre-page">Simulations et vidéos</h1>
+<p class="chapeau">Ces liens ouvrent un autre site dans un nouvel onglet. Je les ai choisis pour leur qualité et pour leur respect de ta vie privée.</p>
+{% for g in groupes %}
+<section class="groupe" aria-labelledby="g{{ loop.index }}">
+  <h2 class="groupe__titre" id="g{{ loop.index }}">{{ g.titre }}</h2>
+  <ul class="liens">
+    {% for l in g.liens %}
+    <li class="lien lien--{{ l.type }}">
+      <a href="{{ l.url }}" rel="noopener noreferrer" target="_blank">
+        <span class="lien__type">{{ ic.icone('video' if l.type == 'video' else 'simulation') }}{{ 'Vidéo' if l.type == 'video' else 'Simulation' }}</span>
+        <span class="lien__titre">{{ l.titre }}</span>
+        {% if l.commentaire %}<span class="lien__com">{{ l.commentaire }}</span>{% endif %}
+        <span class="lien__meta">
+          {% for n in l.niveaux or [] %}<span class="etiquette etiquette--{{ 'n6' if n == '6e' else 'n4' }}">{{ n }}</span>{% endfor %}
+          <span class="lien__dom">{{ ic.icone('externe') }}{{ l.domaine }}</span>
+        </span>
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% else %}
+<p class="vide">Les premiers liens arrivent bientôt.</p>
+{% endfor %}
+{% endblock %}

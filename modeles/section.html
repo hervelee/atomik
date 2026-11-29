@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% import "_docs.html" as docs %}
+{% block titre %}{{ section.titre }}{% endblock %}
+{% block classe_corps %}theme-meth{% endblock %}
+{% block contenu %}
+<header class="bandeau">
+  <div>
+    <h1 class="bandeau__titre">{{ section.titre }}</h1>
+    {% if section.sous_titre %}<p class="bandeau__sous">{{ section.sous_titre }}</p>{% endif %}
+  </div>
+</header>
+{% if section.rubriques|length == 1 %}
+<ul class="docs docs--compact">
+  {% for d in section.rubriques[0].docs %}<li>{{ docs.document(d) }}</li>{% endfor %}
+</ul>
+{% else %}
+{{ docs.rubriques(section.rubriques) }}
+{% endif %}
+{% endblock %}

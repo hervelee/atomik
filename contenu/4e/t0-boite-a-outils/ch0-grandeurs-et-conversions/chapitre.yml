@@ -1,0 +1,48 @@
+# Configuration du chapitre. Voir GUIDE.md pour le mode d'emploi.
+
+titre: "Grandeurs, mesures et conversions"
+numero: 0
+ordre: 0
+problematique: "Comment parler et calculer comme un scientifique ?"
+
+# --- À retenir (traces écrites) ---
+a_retenir:
+  - titre: "Séance 0 – Le vocabulaire des grandeurs et des mesures"
+    fichier: a-retenir-vocabulaire.pdf
+  - titre: "Fiche méthode – convertir des longueurs, aires et volumes"
+    fichier: methode-conversions.pdf
+  - titre: "Tableau de conversion (longueur, masse, capacité)"
+    fichier: tableau-conversion.pdf
+  - titre: "Tableau périodique simplifié"
+    fichier: tableau-periodique.pdf
+
+# --- Exercices ---
+exercices:
+  - titre: "Exercices – conversions de longueur et de masse"
+    fichier: exercices-conversions.pdf
+
+# --- Évaluations (pour s'entraîner) ---
+evaluations:
+  - titre: "Vérification des acquis de 5e – sujet A"
+    fichier: evaluation-acquis-5e-a.pdf
+  - titre: "Vérification des acquis de 5e – sujet B"
+    fichier: evaluation-acquis-5e-b.pdf
+  - titre: "Évaluation – conversions (version A)"
+    fichier: evaluation-conversions-a.pdf
+  - titre: "Évaluation – conversions (version B)"
+    fichier: evaluation-conversions-b.pdf
+
+# --- Corrections ---
+corrections:
+  - titre: "Correction – fiche méthode conversions"
+    fichier: correction-methode-conversions.pdf
+    visible: true
+  - titre: "Correction – exercices de conversion"
+    fichier: correction-exercices-conversions.pdf
+    visible: true
+  - titre: "Corrigé – évaluation conversions A"
+    fichier: correction-evaluation-conversions-a.pdf
+    visible: true
+  - titre: "Corrigé – évaluation conversions B"
+    fichier: correction-evaluation-conversions-b.pdf
+    visible: true

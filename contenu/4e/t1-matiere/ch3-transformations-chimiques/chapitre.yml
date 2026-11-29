@@ -1,0 +1,31 @@
+# Configuration du chapitre. Voir GUIDE.md pour le mode d'emploi.
+
+titre: "Les transformations chimiques"
+numero: 3
+ordre: 3
+problematique: "Comment reconnaître et expliquer une transformation chimique ?"
+
+# --- Activités ---
+activites:
+  - titre: "Mission experts – physique ou chimique ?"
+    fichier: mission-experts.pdf
+  - titre: "Mission experts – les cartes situations"
+    fichier: mission-experts-cartes.pdf
+  - titre: "Activité 1 – Transformation physique ou autre transformation ?"
+    fichier: activite-1-physique-ou-chimique.pdf
+  - titre: "Activité 1 – Photos des situations"
+    fichier: activite-1-photos.pdf
+
+# --- À retenir (traces écrites) ---
+a_retenir:
+  - titre: "Qu'est-ce qu'une transformation chimique ?"
+    fichier: a-retenir-transformation-chimique.pdf
+
+# --- Corrections ---
+corrections:
+  - titre: "Correction – mission experts"
+    fichier: correction-mission-experts.pdf
+    visible: true
+  - titre: "Correction – activité 1"
+    fichier: correction-activite-1.pdf
+    visible: true
